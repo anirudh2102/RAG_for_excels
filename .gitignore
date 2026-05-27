@@ -1,0 +1,8 @@
+*.pyc
+.DS_Store
+backup
+chroma
+RAG Test.venv/
+__pycache__/
+
+data/

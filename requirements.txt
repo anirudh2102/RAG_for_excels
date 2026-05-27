@@ -1,0 +1,9 @@
+pypdf
+langchain
+langchain-chroma
+langchain-ollama
+chromadb # Vector storage
+pandas
+openpyxl
+pytest
+boto3
